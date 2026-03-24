@@ -9,7 +9,6 @@ void main() {
     if (input == 1) {
       print("enter the date of  your birth like yyyy/mm/dd");
       String birth = stdin.readLineSync()!;
-      DateTime today_date = DateTime(2026, 3, 24);
       List<String> calculate_days = birth.split("/");
       int year = 0;
       int months = 0;
@@ -22,7 +21,7 @@ void main() {
       DateTime birthdate = DateTime(year, months, days);
       DateTime today = DateTime.now();
       Duration diff = today.difference(birthdate);
-      print("you lived for ${diff.inDays}days")
+      print("you lived for ${diff.inDays}days\n");
     } else {
       print("programm was ended");
     }
