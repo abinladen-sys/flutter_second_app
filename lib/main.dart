@@ -24,6 +24,7 @@ void main() {
       print("you lived for ${diff.inDays}days\n");
     } else {
       print("programm was ended");
+      break;
     }
   }
 }
