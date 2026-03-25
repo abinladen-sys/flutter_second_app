@@ -21,9 +21,9 @@ void main() {
       DateTime birthdate = DateTime(year, months, days);
       DateTime today = DateTime.now();
       Duration diff = today.difference(birthdate);
-      print("you lived for ${diff.inDays} days\n");
+      print("you lived for $diff days\n");
     } else {
-      print("programm was ended");
+      print("*** programm was ended ***");
       break;
     }
   }
